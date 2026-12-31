@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="matrix-banner.png">
-    <img src="matrix-banner.gif" alt="Erik Elgan — animated Matrix background with ASCII porcupine artwork" width="100%">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/NerdyPorcupine-Squared/NerdyPorcupine-Squared/79738d310bef0c513e9b17af9d7e86cab61d9148/matrix-banner.png">
+    <img src="https://raw.githubusercontent.com/NerdyPorcupine-Squared/NerdyPorcupine-Squared/79738d310bef0c513e9b17af9d7e86cab61d9148/matrix-banner.gif" alt="Erik Elgan — animated Matrix background with ASCII porcupine artwork" width="100%">
   </picture>
 </p>
 
