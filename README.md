@@ -29,6 +29,8 @@ The chart below the README updates live.
 
 ## Now playing · Spotify
 
-Live Spotify display coming soon.
-
-<!-- Replace this line with the authorized Spotify now playing card when configured. -->
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img alt="Spotify now playing" src="https://spotify-github-profile.kittinanx.com/api/view?uid=7nvhg5hkwoibsall6kqs00k30&cover_image=true&theme=compact&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false">
+  </a>
+</p>
