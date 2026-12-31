@@ -1,36 +1,34 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="matrix-name.png">
-    <img src="matrix-name.gif" alt="Erik Elgan — animated Matrix code background" width="100%">
-  </picture>
-</p>
+# Erik Elgan
 
-<p align="center">
-  <strong><a href="https://www.linkedin.com/in/erik-elgan/">LinkedIn</a></strong> &nbsp;·&nbsp; <a href="https://github.com/NerdyPorcupine-Squared?tab=repositories">Repositories</a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/erik-elgan/) · [Repositories](https://github.com/NerdyPorcupine-Squared?tab=repositories)
 
 ## About me
 
-I’m studying Cybersecurity & Information Systems at Neumont University. My experience in IT support, endpoint management, and workflow automation informs the practical tools I build.
+I'm studying Cybersecurity & Information Systems at Neumont University. My experience in IT support, endpoint management, and workflow automation informs the practical tools I build.
 
 ## Project showcase
 
-[![Featured project: MarkedUp v1.0.0 — color-coded Markdown, automatic tables of contents, standalone editing tools](markedup-showcase.png)](https://github.com/NerdyPorcupine-Squared/MarkedUp)
+### [MarkedUp](https://github.com/NerdyPorcupine-Squared/MarkedUp) · v1.0.0
 
-<!-- Add additional linked project cards here as new projects are published. -->
+A standalone VS Code extension designed for technical notes and everyday Markdown editing.
 
-[View MarkedUp source code](https://github.com/NerdyPorcupine-Squared/MarkedUp) · [Full feature demos](https://github.com/NerdyPorcupine-Squared/MarkedUp#readme)
+- Color-coded notes, commands, and file paths
+- Automatically updated tables of contents
+- Standalone Markdown editing tools
+
+[Source code](https://github.com/NerdyPorcupine-Squared/MarkedUp) · [Feature demos](https://github.com/NerdyPorcupine-Squared/MarkedUp#readme)
+
+<details>
+<summary>See MarkedUp in action</summary>
+
+[![MarkedUp editor preview](markedup-showcase.png)](https://github.com/NerdyPorcupine-Squared/MarkedUp#readme)
+
+</details>
+
+<!-- Add more projects here as they are published. -->
 
 ## Contribution matrix
 
-[![2026 public GitHub contribution heatmap — snapshot as of Dec 31, 2026](contribution-matrix.png)](https://github.com/NerdyPorcupine-Squared?tab=overview)
+[![Public GitHub contribution activity in 2026](contributions-2026.svg)](https://github.com/NerdyPorcupine-Squared?tab=overview)
 
-The chart below the README updates live.
-
-## Now playing · Spotify
-
-<p align="center">
-  <a href="https://github.com/kittinan/spotify-github-profile">
-    <img alt="Spotify now playing" src="https://spotify-github-profile.kittinanx.com/api/view?uid=7nvhg5hkwoibsall6kqs00k30&cover_image=true&theme=compact&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false">
-  </a>
-</p>
+<sub>Public activity snapshot · Dec 31, 2026. Live activity is displayed below.</sub>
