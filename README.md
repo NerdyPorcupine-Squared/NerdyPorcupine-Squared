@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/NerdyPorcupine-Squared/NerdyPorcupine-Squared/79738d310bef0c513e9b17af9d7e86cab61d9148/matrix-banner.png">
-    <img src="https://raw.githubusercontent.com/NerdyPorcupine-Squared/NerdyPorcupine-Squared/79738d310bef0c513e9b17af9d7e86cab61d9148/matrix-banner.gif" alt="Erik Elgan — animated Matrix background with ASCII porcupine artwork" width="100%">
+    <source media="(prefers-reduced-motion: reduce)" srcset="matrix-name.png">
+    <img src="matrix-name.gif" alt="Erik Elgan — animated Matrix code background" width="100%">
   </picture>
 </p>
 
@@ -13,25 +13,22 @@
 
 I’m studying Cybersecurity & Information Systems at Neumont University. My experience in IT support, endpoint management, and workflow automation informs the practical tools I build.
 
-## Featured project
+## Project showcase
 
-### [MarkedUp](https://github.com/NerdyPorcupine-Squared/MarkedUp) · v1.0.0
+[![Featured project: MarkedUp v1.0.0 — color-coded Markdown, automatic tables of contents, standalone editing tools](markedup-showcase.png)](https://github.com/NerdyPorcupine-Squared/MarkedUp)
 
-A standalone VS Code extension for color-coded technical notes, automatic tables of contents, and Markdown editing.
+<!-- Add additional linked project cards here as new projects are published. -->
 
-[![MarkedUp visual comparison: plain Markdown versus color-coded technical notes](https://raw.githubusercontent.com/NerdyPorcupine-Squared/MarkedUp/main/docs/images/comparison.png)](https://github.com/NerdyPorcupine-Squared/MarkedUp)
+[View MarkedUp source code](https://github.com/NerdyPorcupine-Squared/MarkedUp) · [Full feature demos](https://github.com/NerdyPorcupine-Squared/MarkedUp#readme)
 
-[View project and source code](https://github.com/NerdyPorcupine-Squared/MarkedUp)
+## Contribution matrix
 
-## On repeat · Spotify
+[![2026 public GitHub contribution heatmap — snapshot as of Dec 31, 2026](contribution-matrix.png)](https://github.com/NerdyPorcupine-Squared?tab=overview)
 
-My top five tracks — coming soon.
+The chart below the README updates live.
 
-<!--
-Replace the line above with your five current Spotify tracks:
-1. [Track — Artist](Spotify track URL)
-2. [Track — Artist](Spotify track URL)
-3. [Track — Artist](Spotify track URL)
-4. [Track — Artist](Spotify track URL)
-5. [Track — Artist](Spotify track URL)
--->
+## Now playing · Spotify
+
+Live Spotify display coming soon.
+
+<!-- Replace this line with the authorized Spotify now playing card when configured. -->
