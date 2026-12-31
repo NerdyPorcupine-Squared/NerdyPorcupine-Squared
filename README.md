@@ -6,7 +6,11 @@
 
 <a href="https://github.com/kittinan/spotify-github-profile"><img align="right" width="165" alt="Spotify listening activity" src="https://spotify-github-profile.kittinanx.com/api/view?uid=7nvhg5hkwoibsall6kqs00k30&cover_image=true&theme=compact&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false"></a>
 
-I'm studying Cybersecurity & Information Systems at Neumont University. My experience in IT support, endpoint management, and workflow automation informs the practical tools I build.
+I'm studying Cybersecurity & Information Systems at Neumont University, with an expected graduation in 2028. I currently work in IT support, troubleshooting technical issues, managing Windows endpoints with Intune, and maintaining devices in a production environment.
+
+Outside of work and school, I enjoy building practical tools that make everyday workflows simpler, from browser extensions to Markdown utilities and process automation. I'm also developing my cybersecurity skills through hands-on Linux, networking, and capture-the-flag labs.
+
+I use GitHub to share my projects, document what I learn, and keep improving as an IT professional.
 
 <br clear="right">
 
